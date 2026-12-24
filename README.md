@@ -19,206 +19,157 @@
 
 ## 📌 Overview
 
-**ExpenseFlow** is a full-stack personal finance management application designed to help users track their daily income and expenses efficiently.
+A full-stack personal finance management application built with **Java, Spring Boot, React, and MySQL**. ExpenseFlow helps users manage income and expenses, organize transactions, and monitor their financial activity through a centralized dashboard.
 
-The application provides a centralized platform where users can manage financial transactions, organize categories, monitor monthly spending, and understand their financial activities through a dashboard.
+## Features
 
-Built using **Java, Spring Boot, React.js, and MySQL**, the project follows a layered backend architecture and RESTful API communication between the frontend and backend.
-
-## 🎯 Project Objectives
-
-- Simplify personal income and expense tracking.
-- Provide a centralized financial management platform.
-- Organize transactions using customizable categories.
-- Display financial summaries for better financial awareness.
-- Implement secure user authentication and authorization.
-- Build a scalable application using modern full-stack technologies.
-
-## ✨ Key Features
-
-### 🔐 Authentication & Security
-
+### Authentication and Security
 - User registration and login.
 - JWT-based authentication.
-- Access token and refresh token management.
-- Password encryption.
+- Access token and refresh token handling.
+- Password hashing.
 - Protected API endpoints.
 - User-specific financial data access.
 
-### 📊 Dashboard
-
-- Total income overview.
-- Total expense overview.
-- Financial summary.
+### Dashboard
+- Income and expense summaries.
+- Financial overview.
 - Monthly financial insights.
 - Category-wise expense analysis.
 
-### 💸 Transaction Management
-
-- Add and manage income transactions.
-- Record daily expenses.
+### Transaction Management
+- Add income and expense transactions.
+- View transaction records.
 - Update existing transactions.
 - Delete transactions.
 - Associate transactions with categories.
 
-### 📂 Category Management
-
-- Create custom transaction categories.
+### Category Management
+- Organize transactions using categories.
 - Separate income and expense categories.
-- Update category details.
-- Delete unused categories.
-- Filter categories by type.
+- Filter categories by transaction type.
 
-### 👤 User Management
+## Technology Stack
 
-- Individual user accounts.
-- Profile information management.
-- User-specific transaction management.
+| Layer | Technologies |
+|---|---|
+| Backend | Java 21, Spring Boot 4.2.0 |
+| Frontend | React 19, JavaScript |
+| Database | MySQL 8 |
+| Security | Spring Security, JWT |
+| ORM | Spring Data JPA, Hibernate |
+| API Communication | REST APIs, Axios |
+| API Documentation | Swagger / OpenAPI |
+| UI | Bootstrap 5, CSS |
+| Build Tools | Maven, Vite |
+| Development Tools | IntelliJ IDEA, VS Code, Postman |
 
-## 🛠️ Technology Stack
-
-| Layer               | Technologies                      |
-| ------------------- | --------------------------------- |
-| Frontend            | React.js, JavaScript, HTML5, CSS3 |
-| UI Framework        | Bootstrap 5, Bootstrap Icons      |
-| Backend             | Java 21, Spring Boot              |
-| Security            | Spring Security, JWT              |
-| ORM                 | Spring Data JPA, Hibernate        |
-| Database            | MySQL 8                           |
-| API Communication   | REST APIs, Axios                  |
-| API Documentation   | Swagger / OpenAPI                 |
-| Build Tool          | Maven                             |
-| Development Tools   | IntelliJ IDEA, VS Code, Postman   |
-| Frontend Build Tool | Vite                              |
-
-## 🏗️ Application Architecture
-
-ExpenseFlow follows a layered architecture that separates frontend responsibilities, backend business logic, data access, and database operations.
+## Application Architecture
 
 ```text
-             React Frontend
-                   |
-                   | Axios / REST API
-                   |
-             Spring Boot
-                   |
-          Spring Security + JWT
-                   |
-              Controllers
-                   |
-                Services
-                   |
-              Repositories
-                   |
-             Spring Data JPA
-                   |
-                Hibernate
-                   |
-               MySQL DB
+React Frontend
+      |
+      | Axios / REST API
+      |
+Spring Boot Backend
+      |
+Spring Security + JWT
+      |
+Controllers
+      |
+Services
+      |
+Repositories
+      |
+Spring Data JPA / Hibernate
+      |
+MySQL Database
 ```
 
-### Backend Layers
+The backend follows a layered architecture:
 
-- **Controller Layer:** Handles incoming HTTP requests and API responses.
-- **Service Layer:** Contains application business logic.
-- **Repository Layer:** Handles database operations.
-- **Entity Layer:** Represents database tables.
-- **DTO Layer:** Transfers structured data between application layers.
-- **Security Layer:** Handles JWT authentication and request authorization.
-- **Exception Layer:** Provides centralized exception handling and structured API error responses.
+- **Controller:** Handles HTTP requests and responses.
+- **Service:** Contains business logic.
+- **Repository:** Handles database operations.
+- **Entity:** Represents database entities.
+- **DTO:** Transfers structured data.
+- **Security:** Handles authentication and authorization.
+- **Exception:** Centralizes API error handling.
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 ExpenseFlow/
 │
-├── backend/
+├── expenseFlow/              # Spring Boot backend
 │   ├── src/
 │   │   ├── main/
-│   │   │   ├── java/org/expenseflow/
-│   │   │   │   ├── config/
-│   │   │   │   ├── controller/
-│   │   │   │   ├── dto/
-│   │   │   │   ├── entity/
-│   │   │   │   ├── exception/
-│   │   │   │   ├── repository/
-│   │   │   │   ├── security/
-│   │   │   │   └── service/
+│   │   │   ├── java/
 │   │   │   └── resources/
 │   │   └── test/
+│   ├── .mvn/
+│   ├── mvnw
+│   ├── mvnw.cmd
 │   └── pom.xml
 │
-├── frontend/
+├── expenseflow-frontend/     # React frontend
 │   ├── public/
 │   ├── src/
-│   │   ├── api/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   └── package.json
+│   ├── package.json
+│   └── vite.config.js
 │
-├── .gitignore
+├── .vscode/
 └── README.md
 ```
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 ### Prerequisites
 
-Make sure the following tools are installed:
+Install the following:
 
-- Java 21
-- Maven
-- Node.js and npm
+- Java Development Kit 21
 - MySQL 8
+- Node.js and npm
 - Git
 
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/VASU-GATTE/ExpenseFlow.git
-
 cd ExpenseFlow
 ```
 
-### 2. Database Configuration
+### 2. Create the database
 
-Open MySQL and execute:
+Run this SQL command in MySQL:
 
 ```sql
 CREATE DATABASE expenseflow;
 ```
 
-Configure the database credentials in the backend environment.
+### 3. Configure and run the backend
 
-### 3. Backend Configuration
+Open a terminal in the project root:
 
-Navigate to the backend directory:
-
-```bash
-cd backend
+```powershell
+cd expenseFlow
 ```
 
-Set the following environment variables before starting the application:
-
-**Windows PowerShell:**
+Set the required environment variables in PowerShell:
 
 ```powershell
 $env:MYSQL_PASSWORD="your_mysql_password"
-
-$env:JWT_SECRET="your_secure_base64_encoded_secret"
+$env:JWT_SECRET="your_base64_encoded_jwt_secret"
 ```
 
-The JWT secret must be sufficiently long and compatible with the signing algorithm configured in the application.
+Start the backend:
 
-Start the Spring Boot application:
-
-```bash
+```powershell
 .\mvnw.cmd spring-boot:run
 ```
 
-Backend runs at:
+Backend URL:
 
 `http://localhost:8080`
 
@@ -226,94 +177,75 @@ Swagger API documentation:
 
 `http://localhost:8080/swagger-ui/index.html`
 
-### 4. Frontend Configuration
+### 4. Configure and run the frontend
 
-Open another terminal:
+Open another terminal from the project root:
 
-```bash
-cd frontend
-```
-
-Install dependencies:
-
-```bash
+```powershell
+cd expenseflow-frontend
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
-Frontend runs at:
+Frontend development URL:
 
 `http://localhost:5173`
 
-## 🔌 API Overview
+## API Overview
 
-| Module         | Endpoint                      | Method     |
-| -------------- | ----------------------------- | ---------- |
-| Authentication | `/api/auth/register`          | POST       |
-| Authentication | `/api/auth/login`             | POST       |
-| Authentication | `/api/auth/refresh`           | POST       |
-| User           | `/api/auth/me`                | GET        |
-| Categories     | `/api/categories`             | GET        |
-| Categories     | `/api/categories`             | POST       |
-| Transactions   | `/api/transactions`           | GET / POST |
-| Dashboard      | `/api/dashboard/total-income` | GET        |
+| Module | Endpoint | Method |
+|---|---|---|
+| Authentication | `/api/auth/register` | POST |
+| Authentication | `/api/auth/login` | POST |
+| Authentication | `/api/auth/refresh` | POST |
+| User | `/api/auth/me` | GET |
+| Categories | `/api/categories` | GET, POST |
+| Transactions | `/api/transactions` | GET, POST |
+| Dashboard | `/api/dashboard/total-income` | GET |
 
-*Refer to Swagger UI for the complete API documentation and available request parameters.*
+Refer to Swagger UI for the complete API documentation.
 
-## 🔒 Security Implementation
+## Security Implementation
 
-Security is an important part of ExpenseFlow.
-
-- JWT-based stateless authentication.
+- Stateless JWT-based authentication.
 - Spring Security request filtering.
 - Password hashing.
 - Access and refresh token handling.
-- Authorization of protected endpoints.
+- Protected endpoints.
 - User-specific resource access.
-- Centralized API exception handling.
+- Centralized exception handling.
 
-## 🚀 Learning Outcomes
+## Key Learning Outcomes
 
-Developing ExpenseFlow provided practical experience with:
-
-- Building RESTful APIs using Spring Boot.
-- Implementing JWT authentication and Spring Security.
+- Developing REST APIs with Spring Boot.
+- Implementing authentication and authorization.
+- Working with JWT and Spring Security.
 - Designing relational databases using MySQL.
-- Working with Hibernate and Spring Data JPA.
-- Implementing layered application architecture.
-- Connecting React frontend applications with backend APIs.
-- Managing application state and API responses.
-- Debugging authentication, authorization, and integration issues.
-- Documenting APIs using Swagger/OpenAPI.
+- Using Hibernate and Spring Data JPA.
+- Applying layered backend architecture.
+- Integrating React with Spring Boot.
+- Debugging frontend-backend communication.
+- Documenting APIs with Swagger/OpenAPI.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
-- Interactive financial charts and visual reports.
+- Interactive financial charts.
 - Monthly budgets and spending limits.
-- Recurring transaction management.
-- Export financial reports to PDF and Excel.
-- Email notifications and reminders.
+- Recurring transactions.
+- PDF and Excel report exports.
+- Email notifications.
 - Cloud deployment.
-- Automated testing and CI/CD integration.
+- Automated testing and CI/CD.
 
-## 👨‍💻 Developer
+## Developer
 
-**Vasu Krishna**
+**Vasu Krishna Gatte**
 
-Aspiring Java Full Stack Developer | Spring Boot | React.js | MySQL
+Java Full Stack Developer | Spring Boot | React | MySQL
 
-- GitHub: [VASU-GATTE](https://github.com/VASU-GATTE)
-- Portfolio: [My Portfolio](https://vasukrishnadev.vercel.app/)
+- **GitHub:** [VASU-GATTE](https://github.com/VASU-GATTE)
+- **Portfolio:** [vasukrishnadev.vercel.app](https://vasukrishnadev.vercel.app/)
 
 ---
 
-<p align="center">
-  <b>Built with ❤️ using Java, Spring Boot, React, and MySQL.</b>
-  <br/>
-  <i>ExpenseFlow – Take Control of Your Finances.</i>
-</p>
+*ExpenseFlow – Take Control of Your Finances.*
