@@ -17,6 +17,10 @@
 
 ---
 
+## Application Screenshots
+
+### Dashboard
+![ExpenseFlow Dashboard](assets/screenshots/expenseflow.webp)
 ## 📌 Overview
 
 A full-stack personal finance management application built with **Java, Spring Boot, React, and MySQL**. ExpenseFlow helps users manage income and expenses, organize transactions, and monitor their financial activity through a centralized dashboard.
