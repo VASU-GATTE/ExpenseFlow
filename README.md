@@ -1,8 +1,19 @@
+
 # 💰 ExpenseFlow – Personal Expense Management System
 
-\<p align="center">   \<b>A Full Stack Personal Finance Management Application\</b>   \<br/>   Track expenses, manage income, organize transactions, and gain insights into your financial activities. \</p>
+<p align="center">
+  <b>A Full Stack Personal Finance Management Application</b>
+  <br/>
+  Track expenses, manage income, organize transactions, and gain insights into your financial activities.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-21-orange?style=for-the-badge\&logo=openjdk)" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-4.x-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-4.x-brightgreen?style=for-the-badge\&logo=springboot)" />   \<img src="[https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-blue?style=for-the-badge\&logo=react)" />   \<img src="[https://img.shields.io/badge/MySQL-8-blue?style=for-the-badge&logo=mysql](https://img.shields.io/badge/MySQL-8-blue?style=for-the-badge\&logo=mysql)" />   \<img src="[https://img.shields.io/badge/Authentication-JWT-black?style=for-the-badge](https://img.shields.io/badge/Authentication-JWT-black?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.2.0-brightgreen?style=for-the-badge&logo=springboot" />
+  <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/MySQL-8-blue?style=for-the-badge&logo=mysql" />
+  <img src="https://img.shields.io/badge/Authentication-JWT-black?style=for-the-badge" />
+</p>
 
 ---
 
@@ -166,7 +177,7 @@ Make sure the following tools are installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ExpenseFlow.git
+git clone https://github.com/VASU-GATTE/ExpenseFlow.git
 
 cd ExpenseFlow
 ```
@@ -301,8 +312,8 @@ Aspiring Java Full Stack Developer | Spring Boot | React.js | MySQL
 
 ---
 
-\<p align="center">
-&#x20; \<b>Built with ❤️ using Java, Spring Boot, React, and MySQL.\</b>
-&#x20; \<br/>
-&#x20; \<i>ExpenseFlow – Take Control of Your Finances.\</i>
-\</p>
+<p align="center">
+  <b>Built with ❤️ using Java, Spring Boot, React, and MySQL.</b>
+  <br/>
+  <i>ExpenseFlow – Take Control of Your Finances.</i>
+</p>
